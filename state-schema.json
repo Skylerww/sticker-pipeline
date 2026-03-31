@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenClawStickerState",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "systemState",
+    "behaviorState",
+    "emotionState",
+    "stickerIntent",
+    "intensity",
+    "caption",
+    "style"
+  ],
+  "properties": {
+    "systemState": {
+      "type": "string",
+      "enum": ["offline", "booting", "ready", "error"]
+    },
+    "behaviorState": {
+      "type": "string",
+      "enum": ["idle", "thinking", "talking", "sleepy"]
+    },
+    "emotionState": {
+      "type": "string",
+      "enum": [
+        "calm",
+        "happy",
+        "excited",
+        "focused",
+        "love",
+        "surprised",
+        "sad",
+        "fearful",
+        "angry"
+      ]
+    },
+    "stickerIntent": {
+      "type": "string",
+      "enum": [
+        "ack",
+        "celebrate",
+        "comfort",
+        "complain",
+        "panic",
+        "refuse",
+        "urge",
+        "tease",
+        "busy",
+        "bless"
+      ]
+    },
+    "intensity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "caption": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 24
+    },
+    "style": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceText": {
+      "type": "string"
+    },
+    "sceneTags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "visualHints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    }
+  }
+}

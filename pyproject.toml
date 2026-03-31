@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sticker-pipeline"
+version = "0.1.0"
+description = "Python sticker prompt and Ark Responses pipeline for OpenClaw."
+requires-python = ">=3.11"
+authors = [{ name = "Codex" }]
+dependencies = [
+  "tos>=2.9.0,<3.0.0",
+]
+
+[project.scripts]
+sticker-pipeline = "sticker_pipeline.cli:main"
+
+[tool.setuptools]
+packages = ["sticker_pipeline", "sticker_pipeline.prompts"]
+
+[tool.setuptools.package-data]
+"sticker_pipeline.prompts" = ["*.txt"]

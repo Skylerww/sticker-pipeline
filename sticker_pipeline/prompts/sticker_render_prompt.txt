@@ -1,0 +1,13 @@
+Create a transparent-background reaction sticker for OpenClaw.
+Character: a cute glass-orb lobster AI desktop pet, compact body, expressive eyes, readable silhouette.
+System state: {system_state}.
+Behavior state: {behavior_state}.
+Emotion state: {emotion_state}.
+Sticker intent: {sticker_intent}.
+Intensity level: {intensity}.
+Caption text: "{caption}".
+Style preset: {style}.
+Output should feel like a chat sticker, with bold expression, clean outline, and strong legibility at small size.
+Keep the design cute, slightly sharp, and meme-ready. Avoid full scene backgrounds.
+{extra_scene}
+{extra_hints}
